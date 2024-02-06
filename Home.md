@@ -2,14 +2,14 @@
 
 ## 目录
 
-* [关于界面(Gradio)](https://github.com/Wozzilla/Chatbot-Client/wiki/关于界面)
 * [关于分布式](https://github.com/Wozzilla/Chatbot-Client/wiki/关于分布式)
+* [关于界面(Gradio)](https://github.com/Wozzilla/Chatbot-Client/wiki/关于界面)
 
 ## 关于本项目
 
 * 本项目是**云南大学-2020级智能科学与技术**的实训项目，目标为构建一个聊天机器人，拥有完整的前后端，并且能够进行语音输入输出。
 * 截至2024年1月18日，借助开源项目和相关论文的研究成功，结合我们的工作，已完成上述目标。
-* 因为最后选择的TTS训练语料来自某游戏角色，并且取得了很好的效果，所以最后我们用她的头像+校徽作为项目组Logo。
+* 因为最后选择的TTS训练语料来自某游戏角色，取得了很好的效果，并且我们大家都很喜欢她，所以最后用她的头像+校徽作为项目组Logo。
 
 <img src="https://github.com/Wozzilla/Chatbot-Client/assets/80385790/b0453f28-90c0-49d4-878d-119babde567b" alt="393b340f04571b79c7639f9ff44d88b2" style="border-radius: 50%" width="10%" height="10%" >
 
@@ -28,7 +28,7 @@
 
 ## 关于Wozzilla项目组
 
-* Wozzilla项目组是一个来自YNU(云南大学~横滨国立大学~)信息学院的一个兴趣小组，由五名成员组成，为了一个共同的项目目标聚在一起，共同完成了本项目。
+* Wozzilla项目组是一个来自YNU(~横滨国立大学~云南大学)信息学院的一个兴趣小组，由五名成员组成，为了一个共同的项目目标聚在一起，共同完成了本项目。
 * 无论是组织名Wozzilla还是模型名Waltz，均包含了'W','Z','L'三个字母——这是五个成员的姓氏首字母。
 
 ## References
